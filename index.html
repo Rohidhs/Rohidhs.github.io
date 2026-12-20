@@ -527,8 +527,8 @@ a:focus-visible,button:focus-visible,.tab:focus-visible,input:focus-visible,text
         <div class="hp-top"><div class="live-pill">IN PROGRESS</div><span style="font-family:var(--mono);font-size:9px;color:var(--text3)">RS &middot; 2026</span></div>
         <div class="hp-content">
           <div class="hp-lbl">Currently working on</div>
-          <div class="hp-title">AI Code Review Bot</div>
-          <div class="hp-sub">Automated GitHub pull-request reviews that flag bugs &amp; security issues</div>
+          <div class="hp-title">WhatsApp Clinic Booking Agent</div>
+          <div class="hp-sub">Multi-agent WhatsApp receptionist for Dubai clinics and salons — booking, reminders and follow-up</div>
           <div class="hp-pills"><span class="hpill">Python</span><span class="hpill">GitHub Webhooks</span><span class="hpill">LLM</span><span class="hpill">Semgrep</span></div>
         </div>
       </div>
@@ -1103,7 +1103,7 @@ const FALLBACK={
 
 function getFallback(q){
   const l=q.toLowerCase();
-  if(l.match(/project|built|autocut|neuro|siri|crew|hapti|work/))return FALLBACK.projects;
+  if(l.match(/project|built|autocut|neuro|siri|crew|hapti|work|whatsapp|clinic|booking|code-review/))return FALLBACK.projects;
   if(l.match(/stack|skill|tech|language|tool|python|torch|lang/))return FALLBACK.stack;
   if(l.match(/open|job|hire|opportu|available|role|contact|email|reach/))return FALLBACK.work;
   if(l.match(/ieee|research|paper|publish|conference|buildathon/))return FALLBACK.research;
